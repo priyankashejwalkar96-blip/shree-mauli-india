@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 54" width="220" height="54" role="img" aria-label="Shree Mauli India">
+  <defs>
+    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a4d24"/>
+      <stop offset="100%" stop-color="#2d7a3a"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield / Crest Emblem -->
+  <path d="M27 4 L47 10 V26 C47 38 37 46 27 50 C17 46 7 38 7 26 V10 Z" fill="url(#crestGrad)" stroke="url(#goldGrad)" stroke-width="2.2"/>
+  <!-- Sprouting Leaf & Wheat -->
+  <path d="M27 36 V18" stroke="#fcd34d" stroke-width="2" stroke-linecap="round"/>
+  <path d="M27 28 C20 26 17 20 19 15 C24 16 27 22 27 28 Z" fill="url(#goldGrad)"/>
+  <path d="M27 24 C34 22 37 16 35 11 C30 12 27 18 27 24 Z" fill="#ffffff" opacity="0.92"/>
+  <!-- Subtle Globe Arc -->
+  <path d="M15 36 Q27 42 39 36" stroke="#fcd34d" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Brand Wordmark -->
+  <text x="58" y="26" font-family="Georgia, 'Playfair Display', serif" font-weight="700" font-size="17" fill="#1f2937" letter-spacing="0.3">SHREE MAULI</text>
+  <text x="59" y="42" font-family="Arial, sans-serif" font-weight="700" font-size="10.5" fill="#2d7a3a" letter-spacing="2.8">INDIA EXPORTS</text>
+</svg>
