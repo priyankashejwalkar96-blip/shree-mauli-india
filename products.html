@@ -14,11 +14,11 @@
   <div class="top-bar">
     <div class="container top-bar-inner">
       <div class="top-bar-left">
-        <span>&#9993; exports@shreemauliindia.com</span>
-        <span>&#9742; +91 98765 43210</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> exports@shreemauliindia.com</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +91 98765 43210</span>
       </div>
       <div class="top-bar-right">
-        <span class="badge-pill">APEDA &bull; FSSAI &bull; ISO 22000 Certified</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Pune / Nashik, Maharashtra, India</span>
       </div>
     </div>
   </div>
@@ -99,22 +99,53 @@
 
     <section class="section">
       <div class="container">
-        <div class="filter-tabs" role="tablist" aria-label="Product Categories">
-          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Products</button>
-          <button class="filter-btn" data-filter="fruits" role="tab" aria-selected="false">Fresh Fruits</button>
-          <button class="filter-btn" data-filter="vegetables" role="tab" aria-selected="false">Fresh Vegetables</button>
-          <button class="filter-btn" data-filter="spices" role="tab" aria-selected="false">Indian Spices</button>
-          <button class="filter-btn" data-filter="grains" role="tab" aria-selected="false">Grains &amp; Pulses</button>
-        </div>
+        <div class="products-layout">
+          <aside class="products-sidebar" aria-label="Product Categories">
+            <h2 class="products-sidebar-title">Categories</h2>
+            <div class="filter-tabs" role="tablist" aria-label="Product Categories">
+              <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+                <span>All Products</span>
+                <span class="cat-count">12</span>
+              </button>
+              <button class="filter-btn" data-filter="fruits" role="tab" aria-selected="false">
+                <span>Fresh Fruits</span>
+                <span class="cat-count">2</span>
+              </button>
+              <button class="filter-btn" data-filter="vegetables" role="tab" aria-selected="false">
+                <span>Fresh Vegetables</span>
+                <span class="cat-count">2</span>
+              </button>
+              <button class="filter-btn" data-filter="dry-fruits" role="tab" aria-selected="false">
+                <span>Natural Dry Fruits</span>
+                <span class="cat-count">2</span>
+              </button>
+              <button class="filter-btn" data-filter="spices" role="tab" aria-selected="false">
+                <span>Aromatic Spices</span>
+                <span class="cat-count">2</span>
+              </button>
+              <button class="filter-btn" data-filter="grains" role="tab" aria-selected="false">
+                <span>Grains &amp; Pulses</span>
+                <span class="cat-count">2</span>
+              </button>
+              <button class="filter-btn" data-filter="other" role="tab" aria-selected="false">
+                <span>Other Food Products</span>
+                <span class="cat-count">2</span>
+              </button>
+            </div>
+          </aside>
 
-        <div class="products-grid" id="productsGrid">
-          <article class="product-card" data-category="fruits">
-            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80" alt="Fresh Bhagwa Pomegranates and Fruits" loading="lazy" /></div>
+          <div class="products-grid" id="productsGrid">
+          <!-- Fresh Fruits -->
+          <article class="product-card" data-category="fruits" id="fruits">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80" alt="Fresh Bhagwa Pomegranates" loading="lazy" /></div>
             <div class="card-body">
               <span class="card-tag">Fresh Fruits</span>
               <h3>Fresh Pomegranates (Bhagwa)</h3>
-              <p>Deep red arils, high brix level, export-grade corrugated box packing.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <p>Deep red arils, high brix level, export-grade 3.5 kg / 5 kg corrugated box packing.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=pomegranates" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
 
@@ -122,19 +153,26 @@
             <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=700&q=80" alt="Alphonso Mangoes and Cavendish Bananas" loading="lazy" /></div>
             <div class="card-body">
               <span class="card-tag">Fresh Fruits</span>
-              <h3>Cavendish Bananas &amp; Mangoes</h3>
-              <p>Alphonso &amp; Kesar mangoes, G9 Cavendish bananas with cold-chain dispatch.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <h3>Alphonso Mangoes &amp; G9 Bananas</h3>
+              <p>GI-tagged Ratnagiri Alphonso, Kesar mangoes &amp; G9 Cavendish bananas with cold-chain dispatch.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=mangoes-bananas" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
 
-          <article class="product-card" data-category="vegetables">
+          <!-- Fresh Vegetables -->
+          <article class="product-card" data-category="vegetables" id="vegetables">
             <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=700&q=80" alt="Nashik Red and White Onions" loading="lazy" /></div>
             <div class="card-body">
               <span class="card-tag">Fresh Vegetables</span>
               <h3>Nashik Red &amp; White Onions</h3>
-              <p>Well-cured, uniform size grading (45mm&ndash;65mm+), mesh bag packaging.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <p>Well-cured, uniform size grading (45mm&ndash;65mm+), 10 kg / 25 kg mesh bag packaging.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=onions" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
 
@@ -142,31 +180,123 @@
             <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=700&q=80" alt="Fresh Green Chillies and Okra" loading="lazy" /></div>
             <div class="card-body">
               <span class="card-tag">Fresh Vegetables</span>
-              <h3>Green Chillies &amp; Okra</h3>
-              <p>G4 &amp; Bhavnagri green chillies, tender okra packed for air &amp; sea freight.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <h3>G4 Green Chillies &amp; Tender Okra</h3>
+              <p>Farm-fresh G4 green chillies and export-grade okra packed for air &amp; sea freight.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=chillies-okra" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Natural Dry Fruits -->
+          <article class="product-card" data-category="dry-fruits" id="dry-fruits">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=700&q=80" alt="Indian Cashews and Raisins" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Natural Dry Fruits</span>
+              <h3>W180 / W240 Cashews &amp; Raisins</h3>
+              <p>Premium whole cashews and golden/green Nashik raisins in vacuum-sealed export cartons.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=cashews-raisins" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="dry-fruits">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=700&q=80" alt="Almonds, Walnuts and Pistachios" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Natural Dry Fruits</span>
+              <h3>Almonds, Walnuts &amp; Dates</h3>
+              <p>Carefully sorted, moisture-controlled dry fruits with custom private-label retail packs.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=almonds-walnuts" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Aromatic Spices -->
+          <article class="product-card" data-category="spices" id="spices">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80" alt="Turmeric, Cumin and Red Chilli" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Aromatic Spices</span>
+              <h3>Turmeric, Cumin &amp; Red Chilli</h3>
+              <p>High-curcumin Salem/Erode turmeric, Jeera, and Guntur/Byadgi chillies (EU/US MRL compliant).</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=turmeric-cumin" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
 
           <article class="product-card" data-category="spices">
-            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80" alt="Authentic Indian Spices" loading="lazy" /></div>
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=700&q=80" alt="Cardamom, Black Pepper and Coriander" loading="lazy" /></div>
             <div class="card-body">
-              <span class="card-tag">Indian Spices</span>
-              <h3>Turmeric, Cumin &amp; Red Chilli</h3>
-              <p>High-curcumin Salem/Erode turmeric, Jeera, and Guntur/Byadgi chillies.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <span class="card-tag">Aromatic Spices</span>
+              <h3>Cardamom, Black Pepper &amp; Coriander</h3>
+              <p>Aromatic whole and ground Indian spices, lab-tested and packed in moisture-barrier bags.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=cardamom-pepper" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Grains & Pulses -->
+          <article class="product-card" data-category="grains" id="grains">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="1121 Basmati Rice and Millets" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Grains &amp; Pulses</span>
+              <h3>1121 Basmati Rice &amp; Millets</h3>
+              <p>Extra-long grain Basmati, Sona Masoori, and nutritious Indian millets in 25 kg / 50 kg PP bags.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=basmati-millets" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
 
           <article class="product-card" data-category="grains">
-            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80" alt="Indian Basmati Rice and Millets" loading="lazy" /></div>
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=700&q=80" alt="Chickpeas, Lentils and Toor Dal" loading="lazy" /></div>
             <div class="card-body">
               <span class="card-tag">Grains &amp; Pulses</span>
-              <h3>Basmati Rice &amp; Millets</h3>
-              <p>1121 Basmati, Sona Masoori, and nutritious Indian millets in bulk PP bags.</p>
-              <a href="contact.html" class="card-link">Enquire Now &rarr;</a>
+              <h3>Chickpeas, Lentils &amp; Pulses</h3>
+              <p>Sortex-cleaned Kabuli chana, yellow/red lentils, and moong dal for global bulk buyers.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=chickpeas-lentils" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
             </div>
           </article>
+
+          <!-- Other Food Products -->
+          <article class="product-card" data-category="other">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=700&q=80" alt="Natural Jaggery and Honey" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Other Food Products</span>
+              <h3>Organic Jaggery &amp; Raw Honey</h3>
+              <p>Chemical-free Kolhapur jaggery powder/blocks and pure multiflora honey in export jars.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=jaggery-honey" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="other">
+            <div class="media-frame card-img"><img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=80" alt="Dehydrated Onion and Garlic Flakes" loading="lazy" /></div>
+            <div class="card-body">
+              <span class="card-tag">Other Food Products</span>
+              <h3>Dehydrated Onion &amp; Garlic</h3>
+              <p>Export-grade dehydrated onion flakes, powder, and minced garlic for food processors.</p>
+              <div class="product-card-actions">
+                <a href="product-details.html?id=dehydrated-onion" class="btn-view-details">View Details</a>
+                <a href="contact.html" class="btn-request-quote">Request Quote</a>
+              </div>
+            </div>
+          </article>
+        </div>
         </div>
       </div>
     </section>
@@ -271,8 +401,8 @@
       <div class="container footer-bottom-inner">
         <p>&copy; 2026 Shree Mauli India Exports. All Rights Reserved.</p>
         <div class="footer-bottom-links">
-          <a href="trust-compliance.html">Privacy Policy</a>
-          <a href="trust-compliance.html">Terms &amp; Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
         </div>
       </div>
     </div>

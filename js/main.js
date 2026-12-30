@@ -281,4 +281,160 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+
+  // Product Details Page Loader
+  const pdTitleEl = document.getElementById('pdTitle');
+  if (pdTitleEl) {
+    const productsData = {
+      'pomegranates': {
+        cat: 'Fresh Fruits',
+        title: 'Fresh Pomegranates (Bhagwa)',
+        img: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=800&q=80',
+        desc: 'Deep red arils, high brix level, export-grade 3.5 kg / 5 kg corrugated box packing. Hand-harvested from Solapur & Nashik orchards.',
+        origin: 'Solapur & Nashik, Maharashtra, India',
+        packaging: '3.5 kg / 5 kg ventilated corrugated cartons',
+        freight: 'Temperature-controlled Air & Sea Reefer',
+        certs: 'APEDA, FSSAI, Phytosanitary & GlobalG.A.P.'
+      },
+      'mangoes-bananas': {
+        cat: 'Fresh Fruits',
+        title: 'Alphonso Mangoes & G9 Bananas',
+        img: 'https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=700&q=80',
+        desc: 'GI-tagged Ratnagiri Alphonso, Kesar mangoes & G9 Cavendish bananas with pre-cooling and cold-chain dispatch.',
+        origin: 'Ratnagiri & Jalgaon, Maharashtra, India',
+        packaging: '2.5 kg / 4 kg mango boxes; 13 kg banana cartons',
+        freight: 'Air Cargo & Reefer Sea Container',
+        certs: 'APEDA, FSSAI, Hot-Water Treatment & Phytosanitary'
+      },
+      'onions': {
+        cat: 'Fresh Vegetables',
+        title: 'Nashik Red & White Onions',
+        img: 'https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?auto=format&fit=crop&w=700&q=80',
+        desc: 'Well-cured, uniform size grading (45mm–65mm+), pungent aroma, and long shelf life in mesh bag packaging.',
+        origin: 'Lasalgaon & Nashik, Maharashtra, India',
+        packaging: '10 kg / 20 kg / 25 kg Leno Mesh Bags',
+        freight: '20ft / 40ft Reefer & Ventilated Containers',
+        certs: 'APEDA, FSSAI & Phytosanitary Certificate'
+      },
+      'chillies-okra': {
+        cat: 'Fresh Vegetables',
+        title: 'G4 Green Chillies & Tender Okra',
+        img: 'https://images.unsplash.com/photo-1588252303782-cb80119abd6d?auto=format&fit=crop&w=700&q=80',
+        desc: 'Farm-fresh G4 green chillies and tender export-grade okra packed for rapid air & sea freight.',
+        origin: 'Maharashtra & Gujarat, India',
+        packaging: '3.5 kg / 5 kg ventilated corrugated boxes',
+        freight: 'Express Air Freight & Reefer Sea',
+        certs: 'APEDA, FSSAI, MRL Residue Tested & Phytosanitary'
+      },
+      'cashews-raisins': {
+        cat: 'Natural Dry Fruits',
+        title: 'W180 / W240 Cashews & Raisins',
+        img: 'https://images.unsplash.com/photo-1599599810769-bcde5a160d32?auto=format&fit=crop&w=700&q=80',
+        desc: 'Premium whole white cashews and golden/green Nashik raisins in vacuum-sealed export cartons.',
+        origin: 'Konkan & Sangli, Maharashtra, India',
+        packaging: '10 kg / 20 kg vacuum-sealed tin/carton packs',
+        freight: 'Sea Container & Air Cargo',
+        certs: 'FSSAI, ISO 22000:2018 & Phytosanitary'
+      },
+      'almonds-walnuts': {
+        cat: 'Natural Dry Fruits',
+        title: 'Almonds, Walnuts & Dates',
+        img: 'https://images.unsplash.com/photo-1508061253366-f7da158b6d46?auto=format&fit=crop&w=700&q=80',
+        desc: 'Carefully sorted, moisture-controlled dry fruits with custom private-label retail packs.',
+        origin: 'Jammu & Kashmir / Imported & Graded in India',
+        packaging: '5 kg / 10 kg food-grade cartons & retail pouches',
+        freight: 'Sea & Air Freight',
+        certs: 'FSSAI, ISO 22000:2018 & Lab Tested'
+      },
+      'turmeric-cumin': {
+        cat: 'Aromatic Spices',
+        title: 'Turmeric, Cumin & Red Chilli',
+        img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=700&q=80',
+        desc: 'High-curcumin Salem/Erode turmeric, aromatic Jeera, and Guntur/Byadgi chillies compliant with EU & US MRL standards.',
+        origin: 'Sangli, Erode, Unjha & Guntur, India',
+        packaging: '25 kg / 50 kg PP & Kraft Paper Bags',
+        freight: '20ft / 40ft Dry & Reefer Containers',
+        certs: 'Spices Board, APEDA, FSSAI & NABL Lab Reports'
+      },
+      'cardamom-pepper': {
+        cat: 'Aromatic Spices',
+        title: 'Cardamom, Black Pepper & Coriander',
+        img: 'https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=700&q=80',
+        desc: 'Aromatic whole and ground Indian spices, lab-tested for volatile oil content and packed in moisture-barrier bags.',
+        origin: 'Kerala, Karnataka & Rajasthan, India',
+        packaging: '10 kg / 25 kg multi-wall moisture-barrier bags',
+        freight: 'Air & Sea Freight',
+        certs: 'Spices Board, FSSAI & ISO 22000:2018'
+      },
+      'basmati-millets': {
+        cat: 'Grains & Pulses',
+        title: '1121 Basmati Rice & Millets',
+        img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=80',
+        desc: 'Extra-long grain 1121 Basmati, Sona Masoori, and nutritious Indian millets in bulk PP bags.',
+        origin: 'Punjab, Haryana & Maharashtra, India',
+        packaging: '25 kg / 50 kg PP, Jute & Non-Woven Bags',
+        freight: '20ft / 40ft Dry Sea Containers',
+        certs: 'APEDA, FSSAI, ISO 22000 & Fumigation Certificate'
+      },
+      'chickpeas-lentils': {
+        cat: 'Grains & Pulses',
+        title: 'Chickpeas, Lentils & Pulses',
+        img: 'https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=700&q=80',
+        desc: 'Sortex-cleaned Kabuli chana, yellow/red lentils, and moong dal for global bulk buyers.',
+        origin: 'Madhya Pradesh & Maharashtra, India',
+        packaging: '25 kg / 50 kg PP & Jute Sacks',
+        freight: '20ft / 40ft Dry Sea Containers',
+        certs: 'APEDA, FSSAI & Phytosanitary Certificate'
+      },
+      'jaggery-honey': {
+        cat: 'Other Food Products',
+        title: 'Organic Jaggery & Raw Honey',
+        img: 'https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?auto=format&fit=crop&w=700&q=80',
+        desc: 'Chemical-free Kolhapur jaggery powder/blocks and pure multiflora honey in export jars and bulk drums.',
+        origin: 'Kolhapur & Western Ghats, India',
+        packaging: '500g / 1kg retail jars & 25 kg bulk packs',
+        freight: 'Sea & Air Freight',
+        certs: 'APEDA, FSSAI & ISO 22000:2018'
+      },
+      'dehydrated-onion': {
+        cat: 'Other Food Products',
+        title: 'Dehydrated Onion & Garlic',
+        img: 'https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&w=700&q=80',
+        desc: 'Export-grade dehydrated white/red onion flakes, powder, and minced garlic for global food processors.',
+        origin: 'Mahuva, Gujarat & Maharashtra, India',
+        packaging: '14 kg / 20 kg poly-lined cartons',
+        freight: '20ft / 40ft Dry Sea Containers',
+        certs: 'APEDA, FSSAI, ISO 22000 & Lab Tested'
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('id') || 'pomegranates';
+    const item = productsData[id] || productsData['pomegranates'];
+
+    document.title = `${item.title} | Shree Mauli India`;
+    document.getElementById('pdCat').textContent = item.cat;
+    document.getElementById('pdBannerTitle').textContent = item.title;
+    const breadCat = document.getElementById('pdBreadCat');
+    const breadTitle = document.getElementById('pdBreadTitle');
+    if (breadCat) breadCat.textContent = item.cat;
+    if (breadTitle) breadTitle.textContent = item.title;
+    pdTitleEl.textContent = item.title;
+    const pdSubtitle = document.getElementById('pdSubtitle');
+    if (pdSubtitle) pdSubtitle.textContent = `Premium Quality ${item.title} Exporter from India`;
+    const pdSku = document.getElementById('pdSku');
+    if (pdSku) pdSku.textContent = `SMI-${id.slice(0, 4).toUpperCase()}-01`;
+    document.getElementById('pdDesc').textContent = `Shree Mauli India is a trusted exporter of ${item.title}, sourced directly from certified Indian farms. ${item.desc}`;
+    const pdImg = document.getElementById('pdImg');
+    pdImg.src = item.img;
+    pdImg.alt = item.title;
+    document.getElementById('pdOrigin').textContent = item.origin;
+    const pdGrade = document.getElementById('pdGrade');
+    const pdMoq = document.getElementById('pdMoq');
+    if (pdGrade) pdGrade.textContent = item.grade || 'Export Grade A (Sorted & Graded)';
+    if (pdMoq) pdMoq.textContent = item.moq || '500 kg (Air) / 1×20ft Container (Sea)';
+    document.getElementById('pdPackaging').textContent = item.packaging;
+    document.getElementById('pdFreight').textContent = item.freight;
+    document.getElementById('pdCerts').textContent = item.certs;
+  }
 });
