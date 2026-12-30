@@ -124,7 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Get a Quote Modal (works across all pages)
-  const quoteTriggers = document.querySelectorAll('.header-actions .btn-primary');
+  const quoteTriggers = document.querySelectorAll('.header-actions .btn-primary, #openQuoteModal');
   if (quoteTriggers.length > 0) {
     const modalBackdrop = document.createElement('div');
     modalBackdrop.className = 'quote-modal-backdrop';
@@ -259,5 +259,26 @@ document.addEventListener('DOMContentLoaded', () => {
     );
 
     counters.forEach((c) => observer.observe(c));
+  }
+
+  // FAQ Accordion
+  const faqItems = document.querySelectorAll('.faq-item');
+  if (faqItems.length > 0) {
+    faqItems.forEach((item) => {
+      const btn = item.querySelector('.faq-question');
+      if (!btn) return;
+      btn.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach((el) => {
+          el.classList.remove('active');
+          const elBtn = el.querySelector('.faq-question');
+          if (elBtn) elBtn.setAttribute('aria-expanded', 'false');
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
   }
 });

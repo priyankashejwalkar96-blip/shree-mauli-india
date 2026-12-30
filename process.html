@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
@@ -36,13 +37,13 @@
               <div>
                 <span class="mega-col-title">Company</span>
                 <a href="about.html" class="mega-link"><strong>About Us</strong><small>Our story and journey</small></a>
-                <a href="about.html#profile" class="mega-link"><strong>Company Profile</strong><small>Infrastructure &amp; capabilities</small></a>
-                <a href="about.html#values" class="mega-link"><strong>What We Stand For</strong><small>Our values and principles</small></a>
+                <a href="company-profile.html" class="mega-link"><strong>Company Profile</strong><small>Infrastructure &amp; capabilities</small></a>
+                <a href="what-we-stand-for.html" class="mega-link"><strong>What We Stand For</strong><small>Our values and principles</small></a>
               </div>
               <div>
                 <span class="mega-col-title">Global</span>
                 <a href="process.html" class="mega-link"><strong>Global Presence</strong><small>Our export markets worldwide</small></a>
-                <a href="process.html#certifications" class="mega-link"><strong>Trust &amp; Compliance</strong><small>Certifications and standards</small></a>
+                <a href="trust-compliance.html" class="mega-link"><strong>Trust &amp; Compliance</strong><small>Certifications and standards</small></a>
               </div>
               <div class="mega-promo-card">
                 <span>&#127807;</span>
@@ -139,44 +140,110 @@
         </div>
       </div>
     </section>
+    <section class="section cta-section" id="cta">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-content">
+            <span class="cta-eyebrow">Global Export Partner</span>
+            <h2>Ready to Source Premium Indian Agro Products?</h2>
+            <p>
+              Get farm-fresh produce, authentic spices, and export-compliant packaging delivered to your port on schedule.
+              Request a customized quote for your next shipment today.
+            </p>
+            <div class="cta-actions">
+              <button type="button" class="cta-btn-primary" id="openQuoteModal">Request a Free Quote &rarr;</button>
+              <a href="products.html" class="cta-btn-secondary">Explore Products</a>
+            </div>
+          </div>
+
+          <div class="cta-highlights">
+            <div class="cta-highlight-item">
+              <span class="cta-highlight-value">24 hrs</span>
+              <span class="cta-highlight-label">Fast Quote Turnaround</span>
+            </div>
+            <div class="cta-highlight-item">
+              <span class="cta-highlight-value">100%</span>
+              <span class="cta-highlight-label">APEDA &amp; Phytosanitary Compliant</span>
+            </div>
+            <div class="cta-highlight-item">
+              <span class="cta-highlight-value">Air &amp; Sea</span>
+              <span class="cta-highlight-label">Cold-Chain Global Logistics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- =========================================================
+       WP TEMPLATE PART: footer.php
+       ========================================================= -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-col">
-        <h3>Shree Mauli India</h3>
-        <p>Connecting India&rsquo;s finest farms with global markets through quality, transparency, and timely logistics.</p>
+        <a href="index.html" class="footer-logo-wrap" aria-label="Shree Mauli India Home">
+          <img src="images/logo.svg" alt="Shree Mauli India Logo" />
+        </a>
+        <p>A premium agricultural export company connecting India&rsquo;s finest farms with global markets worldwide.</p>
+        <div class="footer-socials" aria-label="Social Links">
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
       </div>
       <div class="footer-col">
-        <h4>Quick Links</h4>
+        <h4>Company</h4>
         <ul>
-          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About Us</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="process.html">Export Process</a></li>
+          <li><a href="company-profile.html">Company Profile</a></li>
+          <li><a href="what-we-stand-for.html">What We Stand For</a></li>
+          <li><a href="process.html">Global Presence</a></li>
+          <li><a href="trust-compliance.html">Trust &amp; Compliance</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Products</h4>
         <ul>
-          <li><a href="products.html">Fresh Fruits</a></li>
-          <li><a href="products.html">Fresh Vegetables</a></li>
-          <li><a href="products.html">Indian Spices</a></li>
-          <li><a href="products.html">Grains &amp; Pulses</a></li>
+          <li><a href="products.html#fruits">Fresh Fruits</a></li>
+          <li><a href="products.html#vegetables">Fresh Vegetables</a></li>
+          <li><a href="products.html#dry-fruits">Natural Dry Fruits</a></li>
+          <li><a href="products.html#spices">Aromatic Spices</a></li>
+          <li><a href="products.html#grains">Grains &amp; Pulses</a></li>
+          <li><a href="products.html">Other Food Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="process.html">Export Process</a></li>
+          <li><a href="blog.html">Insights</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="trust-compliance.html">Certificates</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
         <ul>
-          <li>Maharashtra, India</li>
-          <li>exports@shreemauliindia.com</li>
-          <li>+91 98765 43210</li>
+          <li>&#9993; exports@shreemauliindia.com</li>
+          <li>&#9742; +91 98765 43210</li>
+          <li>&#128205; Pune / Nashik, Maharashtra, India</li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2026 Shree Mauli India. All Rights Reserved.</p>
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Shree Mauli India Exports. All Rights Reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="trust-compliance.html">Privacy Policy</a>
+          <a href="trust-compliance.html">Terms &amp; Conditions</a>
+        </div>
       </div>
     </div>
   </footer>
