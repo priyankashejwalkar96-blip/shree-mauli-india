@@ -3353,3 +3353,27 @@ ul {
 .marquee-card:hover .marquee-explore {
   color: var(--secondary);
 }
+/* Responsive Overrides for New Sections (Desktop, Tablet & Mobile) */
+@media (max-width: 992px) {
+  #import-products .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  #import-products .products-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .marquee-card {
+    flex: 0 0 220px;
+  }
+
+  .marquee-card img {
+    height: 150px;
+  }
+
+  .director-card {
+    max-width: 100%;
+  }
+}
