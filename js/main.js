@@ -299,6 +299,206 @@ document.addEventListener('DOMContentLoaded', () => {
   const pdTitleEl = document.getElementById('pdTitle');
   if (pdTitleEl) {
     const productsData = {
+      'red-onion': {
+        cat: 'Export • Fresh Vegetables',
+        title: 'Red Onion',
+        img: 'images/product-red-onion.jpg',
+        desc: 'Export-grade Nashik Red Onions, cured and packed in ventilated mesh bags for long-distance transit.',
+        origin: 'Nashik, Maharashtra, India',
+        packaging: '5 kg / 10 kg / 20 kg / 25 kg Leno mesh bags',
+        freight: 'Sea Reefer & Dry Container / Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'potato': {
+        cat: 'Export • Fresh Vegetables',
+        title: 'Potato',
+        img: 'images/product-potato.jpg',
+        desc: 'Farm-fresh, uniform-size Indian potatoes sorted and graded for global wholesale and retail markets.',
+        origin: 'Maharashtra & Gujarat, India',
+        packaging: '10 kg / 20 kg / 25 kg mesh or jute bags',
+        freight: 'Sea Reefer & Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'garlic': {
+        cat: 'Export • Fresh Vegetables',
+        title: 'Garlic',
+        img: 'https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=800&q=80',
+        desc: 'Aromatic, well-cured Indian garlic bulbs with tight cloves and extended shelf life.',
+        origin: 'Madhya Pradesh & Maharashtra, India',
+        packaging: '5 kg / 10 kg / 20 kg mesh bags or cartons',
+        freight: 'Sea & Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'green-chilli': {
+        cat: 'Export • Fresh Vegetables',
+        title: 'Green Chilli',
+        img: 'images/product-green-chilli.jpg',
+        desc: 'Fresh, pungent G4 green chillies air-freighted in ventilated cartons to preserve crispness.',
+        origin: 'Maharashtra, India',
+        packaging: '4 kg / 5 kg ventilated corrugated cartons',
+        freight: 'Temperature-controlled Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'other-fresh-vegetables': {
+        cat: 'Export • Fresh Vegetables',
+        title: 'Other Fresh Vegetables',
+        img: 'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80',
+        desc: 'Seasonal farm-fresh Indian vegetables graded and packed to international buyer specifications.',
+        origin: 'Pune & Nashik, Maharashtra, India',
+        packaging: 'Custom export cartons & crates',
+        freight: 'Air & Sea Reefer Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'pomegranate': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Pomegranate',
+        img: 'images/product-pomegranate.jpg',
+        desc: 'Ruby-red Bhagwa pomegranates with high brix and export-grade sorting.',
+        origin: 'Solapur & Nashik, Maharashtra, India',
+        packaging: '3.5 kg / 5 kg ventilated corrugated cartons',
+        freight: 'Temperature-controlled Air & Sea Reefer',
+        certs: 'APEDA, FSSAI, Phytosanitary & GlobalG.A.P.'
+      },
+      'grapes': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Grapes',
+        img: 'https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=800&q=80',
+        desc: 'Crisp Thompson Seedless & black grapes from Nashik vineyards, pre-cooled for export.',
+        origin: 'Nashik, Maharashtra, India',
+        packaging: '4.5 kg / 5 kg punnets in master cartons',
+        freight: 'Temperature-controlled Air & Sea Reefer',
+        certs: 'APEDA, FSSAI & GlobalG.A.P.'
+      },
+      'watermelon': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Watermelon',
+        img: 'https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=800&q=80',
+        desc: 'Sweet, juicy export-quality watermelons with careful handling and cushioned packing.',
+        origin: 'Maharashtra, India',
+        packaging: 'Export-grade corrugated bins / cartons',
+        freight: 'Sea Reefer & Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'orange': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Orange',
+        img: 'images/product-orange.jpg',
+        desc: 'Fresh Nagpur oranges with vibrant color and natural citrus sweetness.',
+        origin: 'Nagpur, Maharashtra, India',
+        packaging: '10 kg / 15 kg ventilated cartons',
+        freight: 'Sea Reefer & Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'sweet-lime': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Sweet Lime',
+        img: 'images/product-sweet-lime.jpg',
+        desc: 'Juicy, hand-picked Mosambi (Sweet Lime) for fresh juice & retail markets.',
+        origin: 'Maharashtra, India',
+        packaging: '10 kg / 15 kg ventilated cartons',
+        freight: 'Sea Reefer & Air Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'banana': {
+        cat: 'Export • Fresh Fruits',
+        title: 'Banana',
+        img: 'images/product-banana.jpg',
+        desc: 'Grand Naine (G9) Cavendish bananas packed in export-grade ventilated boxes.',
+        origin: 'Jalgaon & Solapur, Maharashtra, India',
+        packaging: '13 kg / 13.5 kg export cartons',
+        freight: 'Sea Reefer Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'fresh-coconut': {
+        cat: 'Export • Agro Commodities',
+        title: 'Fresh Coconut',
+        img: 'images/product-fresh-coconut.jpg',
+        desc: 'Semi-husked & mature Indian coconuts with rich kernel and natural water.',
+        origin: 'South India & Maharashtra',
+        packaging: '25 / 30 pcs PP woven bags',
+        freight: 'Sea Container Freight',
+        certs: 'APEDA, FSSAI & Phytosanitary Certified'
+      },
+      'basmati-rice': {
+        cat: 'Export • Agro Commodities',
+        title: 'Basmati Rice',
+        img: 'images/product-basmati-rice.jpg',
+        desc: 'Aged 1121 & Traditional extra-long-grain aromatic Basmati rice.',
+        origin: 'Punjab & Haryana, India',
+        packaging: '5 kg / 10 kg / 25 kg / 50 kg PP & Jute bags',
+        freight: 'Sea Container Freight',
+        certs: 'APEDA, FSSAI & ISO 22000:2018'
+      },
+      'non-basmati-rice': {
+        cat: 'Export • Agro Commodities',
+        title: 'Non-Basmati Rice',
+        img: 'https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=80',
+        desc: 'IR64, Sona Masoori, and Swarna parboiled & raw rice varieties for bulk export.',
+        origin: 'India',
+        packaging: '25 kg / 50 kg PP woven bags',
+        freight: 'Sea Container Freight',
+        certs: 'APEDA, FSSAI & ISO 22000:2018'
+      },
+      'moringa-powder': {
+        cat: 'Export • Agro Commodities',
+        title: 'Moringa Powder',
+        img: 'images/product-moringa-powder.jpg',
+        desc: '100% pure, shade-dried organic Moringa leaf powder for nutraceutical & food markets.',
+        origin: 'Maharashtra & Tamil Nadu, India',
+        packaging: '10 kg / 20 kg / 25 kg food-grade lined cartons',
+        freight: 'Air & Sea Freight',
+        certs: 'FSSAI, APEDA & ISO 22000:2018'
+      },
+      'indian-spices': {
+        cat: 'Export • Agro Commodities',
+        title: 'Indian Spices',
+        img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=800&q=80',
+        desc: 'Whole & ground turmeric, cumin, coriander, and red chilli spices.',
+        origin: 'Sangli, Unjha & Guntur, India',
+        packaging: '10 kg / 25 kg / 50 kg moisture-barrier bags',
+        freight: 'Sea & Air Freight',
+        certs: 'Spices Board, FSSAI & ISO 22000:2018'
+      },
+      'corn-ddgs': {
+        cat: 'Import Category',
+        title: 'Corn DDGS',
+        img: 'images/import-corn-ddgs.jpg',
+        desc: 'High-protein Dried Distillers Grains with Solubles for livestock and poultry feed.',
+        origin: 'Global Sourcing',
+        packaging: '50 kg PP bags / Bulk container',
+        freight: 'Sea Container Freight',
+        certs: 'Import Quality & Lab Tested'
+      },
+      'rice-ddgs': {
+        cat: 'Import Category',
+        title: 'Rice DDGS',
+        img: 'images/import-rice-ddgs.jpg',
+        desc: 'Nutrient-rich Rice Dried Distillers Grains with Solubles for balanced animal nutrition.',
+        origin: 'Global Sourcing',
+        packaging: '50 kg PP bags / Bulk container',
+        freight: 'Sea Container Freight',
+        certs: 'Import Quality & Lab Tested'
+      },
+      'animal-feed-ingredients': {
+        cat: 'Import Category',
+        title: 'Animal Feed Ingredients',
+        img: 'images/category-import-feed.jpg',
+        desc: 'Quality-tested feed raw materials and protein supplements for commercial feed mills.',
+        origin: 'Global Sourcing',
+        packaging: '50 kg bags / Jumbo bags',
+        freight: 'Sea Container Freight',
+        certs: 'Import Quality & Lab Tested'
+      },
+      'agricultural-commodities': {
+        cat: 'Import Category',
+        title: 'Agricultural Commodities',
+        img: 'images/category-grains-pulses.jpg',
+        desc: 'Bulk grains, pulses, and agro raw materials sourced from trusted international suppliers.',
+        origin: 'Global Sourcing',
+        packaging: '25 kg / 50 kg PP bags / Bulk',
+        freight: 'Sea Container Freight',
+        certs: 'Phytosanitary & Quality Certified'
+      },
       'pomegranates': {
         cat: 'Fresh Fruits',
         title: 'Fresh Pomegranates (Bhagwa)',
@@ -422,7 +622,7 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const params = new URLSearchParams(window.location.search);
-    const id = params.get('id') || 'pomegranates';
+    const id = params.get('product') || params.get('id') || 'pomegranates';
     const item = productsData[id] || productsData['pomegranates'];
 
     document.title = `${item.title} | Shree Mauli India`;
