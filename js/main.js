@@ -66,6 +66,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Activate category filter from URL hash (e.g. products.html#spices)
+  const applyCategoryFromHash = () => {
+    const hash = window.location.hash.replace('#', '').trim();
+    if (!hash || !filterBtns.length) return;
+    const matchingBtn = Array.from(filterBtns).find((b) => b.dataset.filter === hash);
+    if (matchingBtn) {
+      matchingBtn.click();
+    }
+  };
+
+  applyCategoryFromHash();
+  window.addEventListener('hashchange', applyCategoryFromHash);
+
   // Quote Form Validation (Wireframe Demo)
   quoteForm?.addEventListener('submit', (e) => {
     e.preventDefault();
